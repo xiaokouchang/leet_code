@@ -43,6 +43,25 @@
 //};
 
 
+//·½·¨3
+//class Solution 
+//{
+//public:
+//    void moveZeroes(vector<int>& nums) {
+//        int left = 0;
+//        int dest = -1;
+//        int sz = nums.size();
+//        for (left = 0; left < sz; left++)
+//        {
+//            if (nums[left] != 0)
+//            {
+//                swap(nums[++dest], nums[left]);
+//            }
+//        }
+//    }
+//};
+
+
 //1089
 //¸´Ð´Áã
 //https://leetcode.cn/problems/duplicate-zeros/
