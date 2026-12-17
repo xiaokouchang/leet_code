@@ -393,6 +393,45 @@
 //};
 
 
+//方法8
+//class Solution 
+//{
+//public:
+//    void duplicateZeros(vector<int>& arr) {
+//        int left = -1;
+//        int right = -1;
+//        int sz = arr.size();
+//        // 第1次循环找到最后一个元素
+//        for (int i = 0; right + 1 < sz; i++) {
+//            if (arr[i] == 0) {
+//                right += 2;
+//            }
+//            else {
+//                right++;
+//            }
+//            left++;
+//        }
+//        //最后一个元素是0
+//        if (right >= sz)
+//        {
+//            right = sz - 2;
+//            arr[sz - 1] = 0;
+//            left--;
+//        }
+//        while (right >= 0) {
+//            if (arr[left]) {
+//                arr[right--] = arr[left];
+//            }
+//            else {
+//                arr[right--] = 0;
+//                arr[right--] = 0;
+//            }
+//            left--;
+//        }
+//    }
+//};
+
+
 //第202题
 //快乐数
 //https://leetcode.cn/problems/happy-number/
