@@ -1,4 +1,4 @@
-//283
+283
 //移动零
 //https://leetcode.cn/problems/move-zeroes/description/
 //方法1
@@ -663,6 +663,40 @@
 //};
 
 
+//和为s的两个数字
+//https://leetcode.cn/problems/he-wei-sde-liang-ge-shu-zi-lcof/description/
+//class Solution 
+//{
+//public:
+//    vector<int> twoSum(vector<int>& price, int target) {
+//        vector<int> ret(2, 0);
+//        sort(price.begin(), price.end());
+//        int sz = price.size();
+//        int left = 0;
+//        int right = sz - 1;
+//        while (left < right)
+//        {
+//            int sum = price[left] + price[right];
+//            if (sum < target)
+//            {
+//                left++;
+//            }
+//            else if (sum > target)
+//            {
+//                right--;
+//            }
+//            else
+//            {
+//                ret[0] = price[left];
+//                ret[1] = price[right];
+//                break;
+//            }
+//        }
+//        return ret;
+//    }
+//};
+
+
 //三数之和
 //第15题
 //https://leetcode.cn/problems/3sum/description/
@@ -677,6 +711,10 @@
 //        int n = nums.size();
 //        for (int i = 0; i < n; i++) 
 //        {
+//            if(nums[i]>0)
+//            {
+//                break;
+//            }
 //            // 跳过i的重复元素
 //            if (i > 0 && nums[i] == nums[i - 1])
 //            {
